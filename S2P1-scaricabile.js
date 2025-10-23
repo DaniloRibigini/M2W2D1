@@ -173,7 +173,7 @@ Crea un algoritmo che determini l'ammontare totale che deve essere addebitato al
 /* SCRIVI QUI LA TUA RISPOSTA */
 
 
-// let isMale = male;
+// let isMale = true;
 // let gender = isMale ? "male" : "female";
 // console.log (gender);
 
@@ -191,10 +191,10 @@ Crea un algoritmo che determini l'ammontare totale che deve essere addebitato al
 
 // }
 for (let i = 1; i <=100; i++){
-  if (i % 3 == 0) {
+  if (i % 3 == 0 && i % 5 != 0) {
     console.log(i, ' Fizz')
   }
-  else if (i % 5 == 0) {
+  else if (i % 5 == 0 && i % 3 != 0) {
     console.log(i, 'Buzz')
   }
   else if (i % 3 == 0 && i % 5 == 0)
